@@ -1,0 +1,58 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+node_modules/
+
+# Secrets and local environment files
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local run state, caches, and logs
+.cache/
+.runs/
+*.log
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite-journal
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Hackathon logs, staged traces, and generated submission artifacts
+/log.txt
+/agent-trace/
+/submission-stage/
+/*.zip
+/output.csv
+/code/evaluation/traces/
+
+# Local operational wrappers, session scripts, and one-off probes
+/code/handoff.ps1
+/code/after-coverage.ps1
+/code/probe.py
+/code/verify_access.py
+/code/munito_access.py
+/code/nvidia_media_probe.py
+/code/preflight.py
+/code/pilot_report.py
+/code/smoke.py
+
+# Upstream contest instruction boilerplate (kept locally only)
+/AGENTS.md
+/SUBMISSION.md
+/agent_trace_instructions.md
